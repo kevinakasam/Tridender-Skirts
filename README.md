@@ -12,7 +12,7 @@ Well, basically this adds the awesome Trident Skirts to the Ender 3 - the real T
 ### Why are there so many folders?
 
 There are two versions of the Skirts - The “Only Front”  and the “360 Skirts”. While the Only Front only adds the Skirt to the front the 360 gets mounted all the way around the Ender, which gives it a very beefy look, I really like it.
-Than there are also folders which contains files to create the awesome looking mesh skirts (for both versions) which fill the gaps up with a nice infill pattern!
+Then there are also folders which contains files to create the awesome looking mesh skirts (for both versions) which fill the gaps up with a nice infill pattern!
 
 <table>
   <tr>
